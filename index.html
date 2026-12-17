@@ -1,0 +1,108 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Ap Horizon · Daniel e Camila · Apresentação 3D</title>
+<meta name="claude:search" content="Apresentação 3D do projeto de interiores Ap Horizon, suíte do casal Daniel e Camila, do Studio 2F: quarto, penteadeira e closet com imagens numeradas, legenda de itens, materiais e contato.">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Noto+Serif:wght@400;600&family=Beth+Ellen&display=swap" rel="stylesheet">
+<style>
+:root{--oliva:#626445;--oliva-clara:#A3A06E;--creme:#F2ECE2;--claro:#FBFAF6;--texto:#3E3F2C;--suave:#5F5E4B;--terra:#9E5C42;--verde:#547A50}
+*{box-sizing:border-box;min-width:0}
+html{scroll-behavior:smooth}
+body{margin:0;background:var(--claro);color:var(--texto);font:17px/1.6 'Noto Serif',Georgia,serif;overflow-x:clip}
+h1,h2,h3,p{margin:0}img{display:block;max-width:100%}
+.w{max-width:1200px;margin:0 auto;padding:0 22px}
+.caps{font-size:13px;letter-spacing:.3em;text-transform:uppercase;color:var(--suave)}
+.rot{font-family:'Beth Ellen',cursive;font-weight:400;color:var(--terra);line-height:1.5}
+nav{position:sticky;top:0;z-index:9;background:color-mix(in srgb,var(--claro) 90%,transparent);backdrop-filter:blur(8px);border-bottom:1px solid #e6dfd2}
+nav .w{display:flex;align-items:center;justify-content:space-between;height:60px;gap:12px}
+nav img{height:30px;width:auto}
+nav .ls{display:flex;gap:18px;font-size:14px}nav a{color:var(--suave);text-decoration:none}nav a:hover{color:var(--terra)}
+@media(max-width:700px){nav .ls{gap:10px;font-size:12.5px}}
+.hero{position:relative;min-height:92vh;display:grid;grid-template-columns:minmax(0,.9fr) minmax(0,1.1fr);background:var(--creme);overflow:hidden}
+.hero .t{display:flex;flex-direction:column;align-items:center;justify-content:center;text-align:center;gap:20px;padding:60px 30px;position:relative;z-index:1}
+.hero h1{font-size:clamp(44px,6vw,84px);letter-spacing:.2em;font-weight:400}
+.hero .linha{width:100px;height:2px;background:var(--terra)}
+.hero .rot{font-size:clamp(36px,4.6vw,60px)}
+.hero .lg{width:min(260px,60%);height:auto}
+.hero .ph{background:url(img/r2.jpg) center/cover;min-height:50vh}
+.hero .curva{position:absolute;width:600px;height:440px;left:-260px;bottom:-250px;border-radius:50%;background:var(--oliva-clara);opacity:.45}
+@media(max-width:820px){.hero{grid-template-columns:1fr}.hero .ph{order:-1}}
+.intro{background:var(--oliva);color:#f3efe4;padding:80px 0;text-align:center}
+.intro .rot{color:#f3efe4;font-size:clamp(40px,5vw,64px)}
+.intro p.l{max-width:56ch;margin:16px auto 0;color:#e2dccb;font-size:19px}
+.intro .tabs{display:flex;justify-content:center;gap:12px;flex-wrap:wrap;margin-top:30px}
+.intro .tabs a{color:#f3efe4;border:1.5px solid #cfc9a8;border-radius:999px;padding:10px 22px;text-decoration:none;font-size:15px}
+.intro .tabs a:hover{background:#f3efe4;color:var(--oliva)}
+.amb{padding:80px 0 30px}
+.amb>.w{margin-bottom:30px}.amb h2{font-size:clamp(40px,5vw,60px)}.amb .lead{color:var(--suave);font-size:19px;max-width:60ch}
+.vista{max-width:1300px;margin:0 auto 64px;padding:0 22px;display:grid;grid-template-columns:minmax(0,2.3fr) minmax(0,1fr);gap:32px;align-items:start}
+.foto{position:relative;border-radius:18px;overflow:hidden;box-shadow:0 30px 60px -40px #3e3f2c90}
+.foto img{width:100%;height:auto}
+.foto .num{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;opacity:0;transition:opacity .35s}
+.foto.on .num{opacity:1}
+.tg{position:absolute;left:16px;bottom:16px;border:0;border-radius:999px;padding:11px 20px;background:var(--claro);color:var(--texto);font:600 14px 'Noto Serif',serif;cursor:pointer;box-shadow:0 8px 20px -10px #0006}
+.foto.on .tg{background:var(--terra);color:#fff}
+.tg:focus-visible{outline:3px solid var(--terra);outline-offset:3px}
+figcaption h3{font-size:24px;font-weight:600;margin-bottom:14px}
+figcaption ul,.leg ul{list-style:none;margin:0;padding:0;display:grid;gap:9px}
+li{display:flex;align-items:center;gap:12px;font-size:16px;color:var(--suave)}
+.n{flex:0 0 30px;height:30px;border-radius:50%;display:grid;place-items:center;background:var(--terra);color:#fff;font:600 14px Arial,sans-serif}
+.n.l{background:var(--verde)}
+@media(max-width:860px){.vista{grid-template-columns:1fr}}
+.leg{background:var(--creme);padding:70px 0}
+.leg .cols{display:grid;grid-template-columns:1fr 1fr;gap:40px;margin-top:26px}
+.leg h3{font-size:20px;margin-bottom:14px}
+@media(max-width:700px){.leg .cols{grid-template-columns:1fr}}
+.mat{padding:80px 0}.mat h2{font-size:clamp(40px,5vw,60px)}
+.cards{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:22px;margin-top:30px}
+.card{background:var(--creme);border-radius:16px;overflow:hidden}
+.card img{width:100%;aspect-ratio:3/2;object-fit:cover}
+.card>div{padding:18px 20px 22px}.card h3{font-size:19px}.card .t{color:var(--terra);font-size:15px;margin:4px 0 6px}.card p{font-size:15px;color:var(--suave)}
+@media(max-width:900px){.cards{grid-template-columns:repeat(2,minmax(0,1fr))}}
+.fim{background:var(--claro);border-top:1px solid #e6dfd2;padding:80px 0}
+.fim .w{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.2fr);gap:50px;align-items:center}
+.fim .frase{font-size:clamp(30px,3.6vw,46px);line-height:1.3;color:var(--oliva-clara)}.fim .frase b{color:var(--terra);font-weight:600}
+.fim .b{display:flex;flex-direction:column;align-items:center;gap:22px;text-align:center}
+.fim .b img{width:min(340px,80%);height:auto}
+.pes{display:grid;grid-template-columns:1fr 1fr;gap:26px;font-size:15px;color:var(--suave);line-height:1.7}.pes b{color:var(--texto)}
+.aviso{font-size:14px;font-style:italic;color:var(--suave);margin-top:40px;text-align:center}
+@media(max-width:820px){.fim .w{grid-template-columns:1fr}.pes{grid-template-columns:1fr}}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}.foto .num{transition:none}}
+</style>
+</head>
+<body>
+<nav><div class="w"><img src="img/logo.png" alt="Studio 2F"><div class="ls"><a href="#g0">Quarto</a><a href="#g1">Penteadeira</a><a href="#g2">Closet</a><a href="#materiais">Materiais</a></div></div></nav>
+<header class="hero"><div class="curva"></div><div class="t"><p class="caps">Projeto de interiores · Suíte do casal</p><h1>AP HORIZON</h1><div class="linha"></div><p class="rot">Daniel e Camila</p><img class="lg" src="img/logo.png" alt="Studio 2F, arquitetura e interiores"></div><div class="ph" role="img" aria-label="Quarto do casal com painel amadeirado e o closet ao fundo"></div></header>
+<section class="intro"><div class="w"><h2 class="rot">Suíte do Casal</h2><p class="l">Quarto, closet e penteadeira integrados, em madeira, linho e luz suave. Em cada imagem, toque em “Ver itens numerados” para ver o que é cada coisa.</p><div class="tabs"><a href="#g0">Quarto</a><a href="#g1">Penteadeira</a><a href="#g2">Closet</a></div></div></section>
+<section class="amb" id="g0"><div class="w"><p class="caps">Ambiente 01</p><h2 class="rot">Quarto</h2><p class="lead">Painel amadeirado, cama estofada e luz suave para descansar.</p></div><figure class="vista"><div class="foto"><img src="img/r2.jpg" alt="Quarto e closet integrados" loading="lazy"><img class="num" src="img/r2n.jpg" alt="Quarto e closet integrados, com os itens numerados" loading="lazy">
+<button class="tg" aria-pressed="false">Ver itens numerados</button></div>
+<figcaption><h3>Quarto e closet integrados</h3><ul><li><span class="n">1</span>Painel amadeirado</li><li><span class="n">2</span>Cama estofada</li><li><span class="n">3</span>Criados-mudos</li><li><span class="n">4</span>Quadros</li><li><span class="n">8</span>Tapete</li><li><span class="n">13</span>Closet aberto</li><li><span class="n">14</span>Gaveteiro</li><li><span class="n l">1</span>Sanca com LED</li><li><span class="n l">2</span>Pendentes cônicos</li><li><span class="n l">3</span>Arandelas redondas</li><li><span class="n l">6</span>Perfil de LED no teto</li></ul></figcaption></figure><figure class="vista"><div class="foto"><img src="img/r1.jpg" alt="Parede da cabeceira" loading="lazy"><img class="num" src="img/r1n.jpg" alt="Parede da cabeceira, com os itens numerados" loading="lazy">
+<button class="tg" aria-pressed="false">Ver itens numerados</button></div>
+<figcaption><h3>Parede da cabeceira</h3><ul><li><span class="n">1</span>Painel amadeirado</li><li><span class="n">2</span>Cama estofada</li><li><span class="n">3</span>Criados-mudos</li><li><span class="n">4</span>Quadros</li><li><span class="n l">1</span>Sanca com LED</li><li><span class="n l">2</span>Pendentes cônicos</li></ul></figcaption></figure><figure class="vista"><div class="foto"><img src="img/r3.jpg" alt="Vista da cama para a TV" loading="lazy"><img class="num" src="img/r3n.jpg" alt="Vista da cama para a TV, com os itens numerados" loading="lazy">
+<button class="tg" aria-pressed="false">Ver itens numerados</button></div>
+<figcaption><h3>Vista da cama para a TV</h3><ul><li><span class="n">1</span>Painel amadeirado</li><li><span class="n">2</span>Cama estofada</li><li><span class="n">3</span>Criados-mudos</li><li><span class="n">4</span>Quadros</li><li><span class="n">5</span>Painel da TV</li><li><span class="n">6</span>Prateleira suspensa</li><li><span class="n l">1</span>Sanca com LED</li><li><span class="n l">2</span>Pendentes cônicos</li><li><span class="n l">3</span>Arandelas redondas</li></ul></figcaption></figure><figure class="vista"><div class="foto"><img src="img/r41.jpg" alt="Janela com cortina de linho" loading="lazy"><img class="num" src="img/r41n.jpg" alt="Janela com cortina de linho, com os itens numerados" loading="lazy">
+<button class="tg" aria-pressed="false">Ver itens numerados</button></div>
+<figcaption><h3>Janela com cortina de linho</h3><ul><li><span class="n">1</span>Painel amadeirado</li><li><span class="n">2</span>Cama estofada</li><li><span class="n">3</span>Criados-mudos</li><li><span class="n">4</span>Quadros</li><li><span class="n">5</span>Painel da TV</li><li><span class="n">6</span>Prateleira suspensa</li><li><span class="n">7</span>Cortina de linho</li><li><span class="n l">1</span>Sanca com LED</li><li><span class="n l">2</span>Pendentes cônicos</li></ul></figcaption></figure><figure class="vista"><div class="foto"><img src="img/r40.jpg" alt="Painel da TV e penteadeira" loading="lazy"><img class="num" src="img/r40n.jpg" alt="Painel da TV e penteadeira, com os itens numerados" loading="lazy">
+<button class="tg" aria-pressed="false">Ver itens numerados</button></div>
+<figcaption><h3>Painel da TV e penteadeira</h3><ul><li><span class="n">2</span>Cama estofada</li><li><span class="n">5</span>Painel da TV</li><li><span class="n">6</span>Prateleira suspensa</li><li><span class="n">7</span>Cortina de linho</li><li><span class="n">9</span>Bancada da penteadeira</li><li><span class="n">10</span>Espelho oval</li><li><span class="n">11</span>Puff</li><li><span class="n l">4</span>Arandela da penteadeira</li></ul></figcaption></figure></section><section class="amb" id="g1"><div class="w"><p class="caps">Ambiente 02</p><h2 class="rot">Penteadeira</h2><p class="lead">Bancada suspensa com espelho oval dourado e nicho iluminado.</p></div><figure class="vista"><div class="foto"><img src="img/r6.jpg" alt="Penteadeira" loading="lazy"><img class="num" src="img/r6n.jpg" alt="Penteadeira, com os itens numerados" loading="lazy">
+<button class="tg" aria-pressed="false">Ver itens numerados</button></div>
+<figcaption><h3>Penteadeira</h3><ul><li><span class="n">9</span>Bancada da penteadeira</li><li><span class="n">10</span>Espelho oval</li><li><span class="n">11</span>Puff</li><li><span class="n">12</span>Nichos iluminados</li><li><span class="n l">4</span>Arandela da penteadeira</li><li><span class="n l">5</span>LED dos nichos</li></ul></figcaption></figure><figure class="vista"><div class="foto"><img src="img/r5.jpg" alt="Penteadeira e closet" loading="lazy"><img class="num" src="img/r5n.jpg" alt="Penteadeira e closet, com os itens numerados" loading="lazy">
+<button class="tg" aria-pressed="false">Ver itens numerados</button></div>
+<figcaption><h3>Penteadeira e closet</h3><ul><li><span class="n">2</span>Cama estofada</li><li><span class="n">9</span>Bancada da penteadeira</li><li><span class="n">10</span>Espelho oval</li><li><span class="n">11</span>Puff</li><li><span class="n">13</span>Closet aberto</li><li><span class="n">14</span>Gaveteiro</li><li><span class="n">15</span>Piso porcelanato</li></ul></figcaption></figure></section><section class="amb" id="g2"><div class="w"><p class="caps">Ambiente 03</p><h2 class="rot">Closet</h2><p class="lead">Araras, gavetas e nichos com LED, tudo à vista e organizado.</p></div><figure class="vista"><div class="foto"><img src="img/r7.jpg" alt="Corredor do closet" loading="lazy"><img class="num" src="img/r7n.jpg" alt="Corredor do closet, com os itens numerados" loading="lazy">
+<button class="tg" aria-pressed="false">Ver itens numerados</button></div>
+<figcaption><h3>Corredor do closet</h3><ul><li><span class="n">12</span>Nichos iluminados</li><li><span class="n">13</span>Closet aberto</li><li><span class="n">14</span>Gaveteiro</li><li><span class="n">15</span>Piso porcelanato</li><li><span class="n l">5</span>LED dos nichos</li><li><span class="n l">6</span>Perfil de LED no teto</li></ul></figcaption></figure><figure class="vista"><div class="foto"><img src="img/r8.jpg" alt="Araras e gaveteiro" loading="lazy"><img class="num" src="img/r8n.jpg" alt="Araras e gaveteiro, com os itens numerados" loading="lazy">
+<button class="tg" aria-pressed="false">Ver itens numerados</button></div>
+<figcaption><h3>Araras e gaveteiro</h3><ul><li><span class="n">13</span>Closet aberto</li><li><span class="n">14</span>Gaveteiro</li><li><span class="n">15</span>Piso porcelanato</li><li><span class="n l">5</span>LED dos nichos</li><li><span class="n l">6</span>Perfil de LED no teto</li></ul></figcaption></figure><figure class="vista"><div class="foto"><img src="img/r9.jpg" alt="Nichos iluminados" loading="lazy"><img class="num" src="img/r9n.jpg" alt="Nichos iluminados, com os itens numerados" loading="lazy">
+<button class="tg" aria-pressed="false">Ver itens numerados</button></div>
+<figcaption><h3>Nichos iluminados</h3><ul><li><span class="n">12</span>Nichos iluminados</li><li><span class="n">13</span>Closet aberto</li><li><span class="n">14</span>Gaveteiro</li><li><span class="n l">5</span>LED dos nichos</li><li><span class="n l">6</span>Perfil de LED no teto</li></ul></figcaption></figure></section>
+<section class="leg"><div class="w"><p class="caps">Legenda completa</p><div class="cols"><div><h3>Mobiliário e acabamentos</h3><ul><li><span class="n">1</span>Painel amadeirado</li><li><span class="n">2</span>Cama estofada</li><li><span class="n">3</span>Criados-mudos</li><li><span class="n">4</span>Quadros</li><li><span class="n">5</span>Painel da TV</li><li><span class="n">6</span>Prateleira suspensa</li><li><span class="n">7</span>Cortina de linho</li><li><span class="n">8</span>Tapete</li><li><span class="n">9</span>Bancada da penteadeira</li><li><span class="n">10</span>Espelho oval</li><li><span class="n">11</span>Puff</li><li><span class="n">12</span>Nichos iluminados</li><li><span class="n">13</span>Closet aberto</li><li><span class="n">14</span>Gaveteiro</li><li><span class="n">15</span>Piso porcelanato</li></ul></div><div><h3>Luminárias</h3><ul><li><span class="n l">1</span>Sanca com LED</li><li><span class="n l">2</span>Pendentes cônicos</li><li><span class="n l">3</span>Arandelas redondas</li><li><span class="n l">4</span>Arandela da penteadeira</li><li><span class="n l">5</span>LED dos nichos</li><li><span class="n l">6</span>Perfil de LED no teto</li></ul></div></div></div></section>
+<section class="mat" id="materiais"><div class="w"><p class="caps">Paleta</p><h2 class="rot">Materiais</h2><div class="cards"><div class="card"><img src="img/m_madeira.jpg" alt="Amostra: Amadeirado" loading="lazy"><div><h3>Amadeirado</h3><p class="t">MDF</p><p>Cabeceira, painel da TV, criados-mudos e closet.</p></div></div><div class="card"><img src="img/m_bancada.jpg" alt="Amostra: Bancada branca" loading="lazy"><div><h3>Bancada branca</h3><p class="t">Pedra ou MDF laca</p><p>Penteadeira suspensa, de cantos arredondados.</p></div></div><div class="card"><img src="img/m_linho.jpg" alt="Amostra: Cortina de linho" loading="lazy"><div><h3>Cortina de linho</h3><p class="t">Tecido</p><p>Do teto ao piso, em tom cru.</p></div></div><div class="card"><img src="img/m_piso.jpg" alt="Amostra: Piso claro" loading="lazy"><div><h3>Piso claro</h3><p class="t">Porcelanato</p><p>Em todo o quarto e no closet.</p></div></div></div><p class="aviso" style="text-align:left">Imagens recortadas do 3D, só como referência de cor e textura.</p></div></section>
+<footer class="fim"><div class="w"><p class="frase">Do projeto ao pronto.<br>Arquitetura feita para <b>resolver.</b></p><div class="b"><p class="caps" style="color:var(--terra)">Entre em contato</p><img src="img/logo_final.png" alt="Studio Arq 2F"><div class="pes"><p><b>Fernanda Galvão</b> · CAU A242773-7<br>(71) 99382-0637<br>fernanda.studio2f@gmail.com<br>@studio2f__</p><p><b>Felipe Dominguez</b> · CAU A249673-9<br>(71) 98896-2596<br>felipe.studio2f@gmail.com<br>@studio2f__</p></div><p class="caps">Equipe: Fabrício Prata · Emily Marques</p></div></div><p class="aviso">As imagens são ilustrativas. Medidas, cores e acabamentos são confirmados no projeto executivo.</p></footer>
+<script>
+document.querySelectorAll('.foto').forEach(f=>{const b=f.querySelector('.tg');b.onclick=()=>{const on=f.classList.toggle('on');b.setAttribute('aria-pressed',on);b.textContent=on?'Ver imagem limpa':'Ver itens numerados'}});
+</script>
+</body>
+</html>
